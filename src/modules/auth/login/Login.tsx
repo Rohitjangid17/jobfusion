@@ -1,8 +1,6 @@
-import { Button, Card, Checkbox, Form, Input, Tabs, Typography, } from "antd";
-import { LockOutlined, MailOutlined, } from "@ant-design/icons";
+import { Button, Card, Checkbox, Form, Input, Tabs } from "antd";
+import { AppstoreOutlined, LockOutlined, MailOutlined, } from "@ant-design/icons";
 import { useNavigate } from "react-router-dom";
-
-const { Title, Text } = Typography;
 
 const Login = () => {
     const navigate = useNavigate();
@@ -32,14 +30,14 @@ const Login = () => {
             </Form.Item>
 
             <div className="flex justify-between items-center mb-6">
-                <Checkbox>Remember me</Checkbox>
+                <Checkbox className="checkbox">Remember me</Checkbox>
 
-                <Button type="link" className="!p-0" onClick={() => navigate('/auth/forgot-password')}>
+                <Button type="link" className="!p-0 !text-[#0052CC]" onClick={() => navigate('/auth/forgot-password')}>
                     Forgot Password?
                 </Button>
             </div>
 
-            <Button type="primary" htmlType="submit" size="large" block className="!rounded-xl">
+            <Button htmlType="submit" size="large" block className="!bg-[#0052CC] !text-white !rounded-[20px] !px-4 !py-2 !shadow-none">
                 Login as {role}
             </Button>
         </Form>
@@ -55,21 +53,20 @@ const Login = () => {
                     },
                 }}
             >
-                <div className="text-center mb-8">
-                    <div className="text-4xl mb-3">🚀</div>
+                <div className="flex items-center justify-center gap-2.5 mb-6">
+                    <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#635BFF] text-white shadow-lg shadow-indigo-200">
+                        <AppstoreOutlined className="text-xl" />
+                    </div>
 
-                    <Title level={2} className="!mb-1">
-                        JobFusion
-                    </Title>
-
-                    <Text type="secondary">
-                        Applicant Tracking System
-                    </Text>
+                    <span className="text-[23px] font-bold tracking-tight text-gray-900">
+                        Job<span className="text-[#635BFF]">Fusion</span>
+                    </span>
                 </div>
 
                 <Tabs
                     centered
                     defaultActiveKey="recruiter"
+                    className="tab"
                     items={[
                         {
                             key: "recruiter",

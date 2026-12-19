@@ -72,7 +72,6 @@
     }
 }
 
-/* Sidebar layout */
 .sidebar-sider .ant-layout-sider-children {
     display: flex;
     flex-direction: column;
@@ -81,13 +80,11 @@
     overflow: hidden;
 }
 
-/* Sidebar menu scrolling */
 .sidebar-menu-scroll {
     flex: 1 1 0%;
     min-height: 0;
     overflow-y: auto !important;
     overflow-x: hidden !important;
-
     scrollbar-width: none;
     -ms-overflow-style: none;
 }
@@ -96,7 +93,53 @@
     display: none;
 }
 
-/* Remove Ant Design menu border */
 .sidebar-menu-scroll .ant-menu {
     border-inline-end: none !important;
+}
+
+// checkbox styles
+.checkbox {
+    .ant-checkbox-checked {
+        .ant-checkbox-inner {
+            background-color: #0052cc !important;
+            border-color: #0052cc !important;
+        }
+    }
+
+    &:not(.ant-checkbox-wrapper-disabled):hover .ant-checkbox,
+    .ant-checkbox:not(.ant-checkbox-disabled):hover {
+        .ant-checkbox-inner {
+            border-color: #0052cc !important;
+        }
+    }
+
+    .ant-checkbox-label {
+        color: #00163d !important;
+    }
+}
+
+// tab styles
+.tab {
+    .ant-tabs-nav {
+        .ant-tabs-nav-wrap {
+            .ant-tabs-nav-list {
+                .ant-tabs-tab {
+                    .ant-tabs-tab-btn {
+                        color: #00163d !important;
+                        font-weight: 400 !important;
+                    }
+                }
+
+                .ant-tabs-tab-active {
+                    .ant-tabs-tab-btn {
+                        color: #0052cc !important;
+                    }
+                }
+            }
+        }
+
+        .ant-tabs-ink-bar {
+            background-color: #0052cc !important;
+        }
+    }
 }
