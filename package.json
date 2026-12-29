@@ -11,7 +11,10 @@
   },
   "dependencies": {
     "@ant-design/icons": "^6.3.1",
+    "@tanstack/react-query": "^5.108.9",
+    "@tanstack/react-query-devtools": "^5.108.9",
     "antd": "^6.4.5",
+    "axios": "^1.22.0",
     "country-flag-icons": "^1.6.20",
     "i18next": "^27.1.1",
     "react": "^19.1.0",
