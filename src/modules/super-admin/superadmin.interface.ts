@@ -1,12 +1,64 @@
 export interface Admin {
-    key: number;
+    id: string;
     name: string;
     email: string;
-    phone: string;
-    role: "Admin" | "Moderator";
-    lastLogin: string;
-    status: "Active" | "Inactive";
+    role: "admin" | "moderator";
+    is_active?: boolean;
+    company_id?: string | null;
 }
+
+export interface AdminResponse {
+    success: boolean;
+    message: string;
+    data: {
+        admins?: Admin[];
+        admin?: Admin;
+        total?: number;
+    };
+}
+
+export interface AdminPayload {
+    name: string;
+    email: string;
+    password: string;
+}
+
+// export interface Admin {
+//     id: string;
+//     name: string;
+//     email: string;
+//     role: "admin" | "moderator";
+//     is_active: boolean;
+// }
+
+// export interface AdminResponse {
+//     success: boolean;
+//     message: string;
+//     data: {
+//         admins: Admin[];
+//         total: number;
+//     };
+// }
+
+// export interface AdminPayload {
+//     name: string;
+//     email: string;
+//     password: string;
+// }
+
+// export interface CreateAdminResponse {
+//     success: boolean;
+//     message: string;
+//     data: {
+//         admin: {
+//             id: string;
+//             name: string;
+//             email: string;
+//             role: "admin";
+//             company_id: string | null;
+//         };
+//     };
+// }
 
 export interface Recruiter {
     key: number;

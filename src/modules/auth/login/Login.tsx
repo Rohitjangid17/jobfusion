@@ -3,7 +3,7 @@ import { AppstoreOutlined, LockOutlined, MailOutlined } from "@ant-design/icons"
 import { useNavigate } from "react-router-dom";
 import type { LoginPayload, LoginResponse } from "../auth.interface";
 import { useMutation } from "@tanstack/react-query";
-import { authService } from "../../../core/services/auth.service";
+import { authService } from "../auth.service";
 import axios from "axios";
 import { ERROR_MESSAGE } from "../../../shared/constant";
 
